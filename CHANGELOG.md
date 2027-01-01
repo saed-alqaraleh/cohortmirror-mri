@@ -11,9 +11,8 @@
 
 ### Matched-size sensitivity analysis
 
-The primary analysis was unchanged. With minimum participant reuse across folds, median attenuation was **1.11 percentage points** (central 95% subset range −0.94 to 2.50).
-
-We corrected the [`independent_folds` option](Analysis/matched_size_auc.py) to sample each fold independently. It previously repeated the minimum-reuse procedure with a different seed. Across 20,000 draws, [median attenuation](results/matched_size/summary.csv) was **1.14 percentage points**. The lower endpoint of the central 95% subset range changed from −1.00 to −0.94 percentage points. The upper endpoint remained 2.54.
+- **Primary analysis.** The minimum-reuse result remained unchanged at 1.11 percentage points of attenuation (central 95% subset range −0.94 to 2.50).
+- **Sensitivity analysis.** The [`independent_folds` option](Analysis/matched_size_auc.py) now samples each fold independently instead of repeating the minimum-reuse allocation with a different seed. Across [20,000 draws](results/matched_size/summary.csv), median attenuation was 1.14 percentage points (central 95% subset range −0.94 to 2.54, previously −1.00 to 2.54).
 
 ## 1.1.0, 29 December 2026
 
