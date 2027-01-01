@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/
+Figures/
+Rebuilt/
+local_data/
+patient_predictions_all.csv
+*.pt
+*.pth
+*.keras
+*.h5
+*.nii
+*.nii.gz
+.DS_Store
+
+# Private training workspace artefacts (place outside this repository).
+.ipynb_checkpoints/
+Manifests/
+Neurocon/
+Taowu/
+NEUROCON_FiveFold_Results/
+TAU experiment one/
+TAU experiment two/
+TAU_to_NEUROCON_External_Validation/
+cache/
+png_slices/
+qc_acquisitions/
+qc_examples/
+*manifest.csv
+*predictions*.csv
+*.npz
+*.ckpt
+*.npy
+*.nii
+*.nii.gz

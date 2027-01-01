@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the accompanying article."
+title: "CohortMirror: Transferability of Model Selection and Decision Thresholds Across Parkinson Disease MRI Cohorts (code and results)"
+abstract: "Evaluation framework, study code and aggregate results for the article CohortMirror: Transferability of Model Selection and Decision Thresholds Across Parkinson Disease MRI Cohorts."
+type: software
+version: 1.2.0
+authors:
+  - family-names: Alqaraleh
+    given-names: Saed
+    affiliation: "Department of Data Science and Artificial Intelligence, Mutah University, Karak, Jordan"
+  - family-names: Ahmad
+    given-names: Baraa Alsyed
+    affiliation: "Department of Computer Engineering, Hasan Kalyoncu University, Gaziantep, Türkiye"
+repository-code: "https://github.com/saed-alqaraleh/cohortmirror-mri"
+license: MIT
+keywords:
+  - Parkinson disease
+  - MRI
+  - external validation
+  - model selection
+  - decision threshold
+  - performance assessment
+  - reproducibility

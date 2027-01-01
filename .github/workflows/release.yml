@@ -1,0 +1,70 @@
+name: Versioned release
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cohortmirror-versioned-release
+  cancel-in-progress: false
+
+env:
+  RELEASE_TAG: v1.2.0
+  RELEASE_VERSION: '1.2.0'
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/verify.py
+      - run: python -m unittest discover -s tests -v
+
+  release:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Publish verified version snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            if [ "$(git rev-parse "refs/tags/$RELEASE_TAG^{commit}")" != "$GITHUB_SHA" ]; then
+              echo "An existing release points to a different commit; no changes made."
+              exit 1
+            fi
+            gh release view "$RELEASE_TAG" --json tagName,url,isDraft
+            exit 0
+          fi
+
+          archive="CohortMirror_Repository_v${RELEASE_VERSION}.zip"
+          git archive --format=zip --prefix="cohortmirror-mri-${RELEASE_VERSION}/" \
+            --output="$archive" "$GITHUB_SHA"
+          sha256sum "$archive" > "$archive.sha256"
+
+          gh release create "$RELEASE_TAG" "$archive" "$archive.sha256" \
+            --target "$GITHUB_SHA" \
+            --title "CohortMirror v${RELEASE_VERSION} — Reproducibility and Evaluation Framework" \
+            --notes-file - <<'NOTES'
+          CohortMirror evaluates architecture rankings, training effects and fixed decision thresholds across independent cohorts.
+
+          Version 1.2.0 includes the reusable Python package, a synthetic example, the MRI training and external evaluation notebooks, aggregate results from 160 evaluations and scripts to regenerate the study tables and figures. The archive includes the corrected independent-fold sensitivity analysis.
+
+          Run `python scripts/verify.py` after installing `requirements.txt` with Python 3.12. The aggregate analysis runs on CPU. The data access guide describes the separate requirements for MRI training and participant-level resampling.
+          NOTES
+
+          gh release view "$RELEASE_TAG" --json tagName,url,isDraft,assets

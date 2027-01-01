@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">CohortMirror reciprocal evaluation framework</title>
+  <desc id="desc">NEUROCON and Tao Wu exchange source and target roles. Four architectures, five source folds, and two overlap conditions produce 80 fitted models evaluated on source and external patients with unchanged weights and threshold. Three readouts compare training effects, model selection and decision thresholds.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#64748b"/></marker>
+    
+  </defs>
+  <rect width="1200" height="600" rx="20" fill="#f8fafc"/>
+  <rect x="0.7" y="0.7" width="1198.6" height="598.6" rx="20" fill="none" stroke="#d9e2eb" stroke-width="1.4"/>
+  <text x="40" y="48" font-family="Arial, Helvetica, sans-serif" font-size="29px" font-weight="700" fill="#15334b">CohortMirror | Test whether the benchmark conclusion transfers</text>
+  <text x="40" y="78" font-family="Arial, Helvetica, sans-serif" font-size="16px" fill="#475569">Reciprocal evaluation of a fixed set of fitted models across independent Parkinson disease MRI cohorts</text>
+  <!-- Cohorts -->
+  <rect x="40" y="106" width="350" height="100" rx="12" fill="#fff" stroke="#a9c1d5" stroke-width="1.5"/>
+  <rect x="40" y="106" width="7" height="100" rx="3" fill="#246085"/>
+  <text x="64" y="141" font-family="Arial, Helvetica, sans-serif" font-size="23px" font-weight="700" fill="#15334b">NEUROCON</text>
+  <text x="64" y="170" font-family="Arial, Helvetica, sans-serif" font-size="17px" fill="#334155">43 participants · 27 PD / 16 HC</text>
+  <text x="64" y="191" font-family="Arial, Helvetica, sans-serif" font-size="15px" fill="#475569">Source A · external target D</text>
+  <rect x="810" y="106" width="350" height="100" rx="12" fill="#fff" stroke="#e6bea9" stroke-width="1.5"/>
+  <rect x="1153" y="106" width="7" height="100" rx="3" fill="#b95a2e"/>
+  <text x="834" y="141" font-family="Arial, Helvetica, sans-serif" font-size="23px" font-weight="700" fill="#15334b">Tao Wu</text>
+  <text x="834" y="170" font-family="Arial, Helvetica, sans-serif" font-size="17px" fill="#334155">40 participants · 20 PD / 20 HC</text>
+  <text x="834" y="191" font-family="Arial, Helvetica, sans-serif" font-size="15px" fill="#475569">Source B · external target C</text>
+  <path d="M 414 143 H 779" fill="none" stroke="#246085" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 786 175 H 421" fill="none" stroke="#b95a2e" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="500" y="125" width="200" height="66" rx="10" fill="#f8fafc"/>
+  <text x="600" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18px" font-weight="700" fill="#15334b">Reciprocal transfer</text>
+  <text x="600" y="173" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15px" fill="#475569">A → C  |  B → D</text>
+  <!-- Paired fitting -->
+  <path d="M215 206 V226 H600" fill="none" stroke="#64748b" stroke-width="2"/>
+  <path d="M985 206 V226 H600 V244" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="249" width="1120" height="106" rx="12" fill="#eaf1f7" stroke="#c0d2e1"/>
+  <text x="63" y="276" font-family="Arial, Helvetica, sans-serif" font-size="15px" font-weight="700" letter-spacing="1.1px" fill="#53677c">PAIRED SOURCE FITTING</text>
+  <text x="63" y="304" font-family="Arial, Helvetica, sans-serif" font-size="18px" font-weight="700" fill="#15334b">0% versus 100% subject overlap</text>
+  <text x="63" y="331" font-family="Arial, Helvetica, sans-serif" font-size="15px" fill="#475569">Fixed source test images · equal diagnosis-specific slice budgets</text>
+  <path d="M699 265 V340" stroke="#c2d2df" stroke-width="1.4"/>
+  <text x="723" y="283" font-family="Arial, Helvetica, sans-serif" font-size="17px" fill="#334155">2 cohorts × 4 architectures × 5 folds × 2 conditions</text>
+  <text x="723" y="326" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" fill="#15334b">80 fitted models</text>
+  <path d="M600 355 V374" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="379" width="1120" height="67" rx="12" fill="#15334b"/>
+  <text x="600" y="407" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#fff">160 source and external evaluations</text>
+  <text x="600" y="430" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#dce9f3">Unchanged weights and source-derived decision threshold</text>
+  <path d="M600 446 V460 H220 V474 M600 460 V474 M600 460 H980 V474" fill="none" stroke="#64748b" stroke-width="2"/>
+  <!-- Readouts -->
+  <rect x="40" y="479" width="360" height="91" rx="12" fill="#fff" stroke="#b7ccdc"/>
+  <rect x="40" y="479" width="360" height="5" rx="2.5" fill="#246085"/>
+  <text x="60" y="515" font-family="Arial, Helvetica, sans-serif" font-size="18px" font-weight="700" fill="#15334b">Training effect</text>
+  <text x="60" y="543" font-family="Arial, Helvetica, sans-serif" font-size="17px" fill="#334155">Paired AUC contrasts</text>
+  <rect x="420" y="479" width="360" height="91" rx="12" fill="#fff" stroke="#b7ccdc"/>
+  <rect x="420" y="479" width="360" height="5" rx="2.5" fill="#287e77"/>
+  <text x="440" y="515" font-family="Arial, Helvetica, sans-serif" font-size="18px" font-weight="700" fill="#15334b">Model selection</text>
+  <text x="440" y="543" font-family="Arial, Helvetica, sans-serif" font-size="17px" fill="#334155">External rank and AUC shortfall</text>
+  <rect x="800" y="479" width="360" height="91" rx="12" fill="#fff" stroke="#b7ccdc"/>
+  <rect x="800" y="479" width="360" height="5" rx="2.5" fill="#b95a2e"/>
+  <text x="820" y="515" font-family="Arial, Helvetica, sans-serif" font-size="18px" font-weight="700" fill="#15334b">Decision threshold</text>
+  <text x="820" y="543" font-family="Arial, Helvetica, sans-serif" font-size="17px" fill="#334155">Labels at the unchanged threshold</text>
+</svg>

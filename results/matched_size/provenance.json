@@ -1,0 +1,66 @@
+{
+  "input_sha256": "0fc138688cb63cdfebed932721bc1cc3eaa7f10d039994f02473bb062982da04",
+  "records": 3984,
+  "participants": 83,
+  "evaluations": 160,
+  "seed": 20261216,
+  "repetitions": 20000,
+  "source_fold_sizes": {
+    "A": [
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "B": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ]
+  },
+  "target_class_sizes": {
+    "C": [
+      20,
+      20
+    ],
+    "D": [
+      27,
+      16
+    ]
+  },
+  "reference_all_160_auc_checked": true,
+  "interpretation": "Conditional finite-cohort subset variation, not confidence intervals or p-values."
+}

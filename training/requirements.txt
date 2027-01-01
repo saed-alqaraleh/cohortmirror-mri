@@ -1,0 +1,18 @@
+# Recorded environment of the 80 training runs and 80 external evaluations
+# (Python 3.13.16, Tesla T4). See Data/S6_all_80_training_configuration_digest.csv.
+# The PyTorch builds were the CUDA 13.0 wheels (+cu130):
+#   python -m pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu130
+tensorflow==2.21.0
+keras==3.13.2
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+pandas==2.2.3
+
+# Used for image preparation, splitting, metrics and plots; version not recorded.
+SimpleITK
+Pillow
+scikit-learn
+scipy
+tqdm
+matplotlib
