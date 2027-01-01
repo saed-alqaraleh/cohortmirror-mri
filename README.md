@@ -80,7 +80,7 @@ Stage 5 runs immediately. Stages 1–3 start from MRI obtained from INDI under i
 
 ## Research materials
 
-[Reproduction guide](docs/REPRODUCIBILITY.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Data access and rights](docs/DATA.md) · [Version history](CHANGELOG.md)
+[Reproduction guide](docs/REPRODUCIBILITY.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Data access and rights](docs/DATA.md)
 
 ## Citation and license
 
