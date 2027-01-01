@@ -1,9 +1,16 @@
 cff-version: 1.2.0
 message: "Please cite this research software and the accompanying article."
 title: "CohortMirror: Transferability of Model Selection and Decision Thresholds Across Parkinson Disease MRI Cohorts (code and results)"
-abstract: "Evaluation framework, study code and aggregate results for the article CohortMirror: Transferability of Model Selection and Decision Thresholds Across Parkinson Disease MRI Cohorts."
+abstract: >-
+  CohortMirror tests whether the architecture selected in one Parkinson disease MRI cohort
+  retains its advantage in another. The framework evaluates paired training effects,
+  architecture rankings and fixed decision thresholds in both directions between
+  NEUROCON and Tao Wu. The release includes a reusable Python package, a synthetic
+  example, MRI preprocessing and training code, external evaluation notebooks,
+  aggregate results for 80 fitted models and 160 evaluations, and scripts for
+  numerical verification and reproduction of the study tables and figures.
 type: software
-version: 1.2.0
+version: 1.2.1
 authors:
   - family-names: Alqaraleh
     given-names: Saed

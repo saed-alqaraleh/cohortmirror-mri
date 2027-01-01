@@ -10,8 +10,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  RELEASE_TAG: v1.2.0
-  RELEASE_VERSION: '1.2.0'
+  RELEASE_TAG: v1.2.1
+  RELEASE_VERSION: '1.2.1'
 
 jobs:
   verify:
@@ -62,7 +62,7 @@ jobs:
             --notes-file - <<'NOTES'
           CohortMirror evaluates architecture rankings, training effects and fixed decision thresholds across independent cohorts.
 
-          Version 1.2.0 includes the reusable Python package, a synthetic example, the MRI training and external evaluation notebooks, aggregate results from 160 evaluations and scripts to regenerate the study tables and figures. The archive includes the corrected independent-fold sensitivity analysis.
+          Version 1.2.1 includes the reusable Python package, a synthetic example, the MRI training and external evaluation notebooks, aggregate results from 160 evaluations and scripts to regenerate the study tables and figures. The matched-size analysis includes 20,000 allocations per sampling strategy. This documentation release preserves the analysis code and numerical results from v1.2.0.
 
           Run `python scripts/verify.py` after installing `requirements.txt` with Python 3.12. The aggregate analysis runs on CPU. The data access guide describes the separate requirements for MRI training and participant-level resampling.
           NOTES

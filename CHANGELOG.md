@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1, 2 January 2027
+
+- Updated the research guide, citation metadata and release documentation for archival use. The analysis code and numerical results are unchanged.
+
 ## 1.2.0, 1 January 2027
 
 ### Framework and reproducibility
