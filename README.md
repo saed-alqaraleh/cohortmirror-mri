@@ -87,5 +87,3 @@ Stage 5 runs immediately. Stages 1–3 start from MRI obtained from INDI under i
 Alqaraleh S, Ahmad BA. *CohortMirror: Transferability of Model Selection and Decision Thresholds Across Parkinson Disease MRI Cohorts*. Research software and aggregate results, version 1.2.0 (2027). [BibTeX](CITATION.bib) · [Citation File Format](CITATION.cff)
 
 The [MIT License](LICENSE) covers the original software and its documentation. MRI data, participant-level scores and numerical results are outside the software license.
-
-For questions about the methods or code, use [GitHub Issues](https://github.com/saed-alqaraleh/cohortmirror-mri/issues). Please use synthetic examples and omit participant information.
